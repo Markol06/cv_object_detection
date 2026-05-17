@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Data / models / outputs
+*.pt
+models/
+outputs/
+runs/
+datasets/
+inputs/
+
+# Ultralytics cache
+.ultralytics/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
